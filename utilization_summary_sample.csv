@@ -1,0 +1,11 @@
+service_month,service_category,total_claims,unique_members,total_paid,average_paid
+2025-01,Inpatient,1,1,12500.0,12500.0
+2025-01,Outpatient,1,1,450.75,450.75
+2025-01,Professional,1,1,180.25,180.25
+2025-02,Behavioral Health,1,1,775.0,775.0
+2025-02,Outpatient,1,1,315.5,315.5
+2025-02,Pharmacy,1,1,92.4,92.4
+2025-03,Behavioral Health,1,1,640.0,640.0
+2025-03,Inpatient,1,1,8750.0,8750.0
+2025-03,Pharmacy,1,1,65.3,65.3
+2025-03,Professional,1,1,220.0,220.0
